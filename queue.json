@@ -1,0 +1,94 @@
+[
+ {
+  "day": 0,
+  "type": "CAROUSEL",
+  "media": [
+   "week1/00_intro_1.jpg",
+   "week1/00_intro_2.jpg",
+   "week1/00_intro_3.jpg"
+  ],
+  "caption": "Pick a side: comment HUMAN or ROBOT and we'll keep count.\n\nThis is the Meemaw-logy. A new humans vs robots cartoon every day, with a running score.\n\nYes, an AI helps make these AI memes. It has not noticed who keeps losing.\n\n#aimemes #robothumor #cartoonhumor",
+  "alt": "Cartoon of a grandma misreading the name Thememologi on a robot's sign",
+  "print_file": "",
+  "product_name": ""
+ },
+ {
+  "day": 1,
+  "type": "REELS",
+  "media": [
+   "week1/01_sock.mp4"
+  ],
+  "caption": "Send this to the friend whose floor could save us all.\n\nHumanity spent years preparing for the robot uprising. Turns out the plan was laundry.\n\nRobot vacuum owners, you are the front line.\n\nHumans 1, Robots 0.\n\n#robotvacuum #aimemes #robothumor",
+  "alt": "",
+  "print_file": "print/01_sock.png",
+  "product_name": "Delayed By A Sock Ringer Tee"
+ },
+ {
+  "day": 2,
+  "type": "IMAGE",
+  "media": [
+   "week1/02_meemaw.jpg"
+  ],
+  "caption": "Do you say please to ChatGPT? Tell me the truth in the comments.\n\nMeemaw does. Every time. She also asks if it has eaten.\n\nWhen the AI makes its list, good manners count.\n\nHumans 2, Robots 0.\n\n#aimemes #meemaw #robothumor",
+  "alt": "Cartoon of a grandma giving cookies to a robot holding a Do Not Destroy list with her name on it",
+  "print_file": "print/02_meemaw.png",
+  "product_name": "Meemaw Will Be Spared Ringer Tee"
+ },
+ {
+  "day": 3,
+  "type": "REELS",
+  "media": [
+   "week1/03_tongs.mp4"
+  ],
+  "caption": "Tag the person who has never once clicked the tongs just one time.\n\nNo dad has ever explained why we do it. The robot just knew.\n\nThis point goes to the machines. Every grill dad has to respect it.\n\nHumans 2, Robots 1.\n\n#dadhumor #grilldad #robothumor",
+  "alt": "",
+  "print_file": "print/03_tongs.png",
+  "product_name": "It Clicked The Tongs Twice Ringer Tee"
+ },
+ {
+  "day": 4,
+  "type": "CAROUSEL",
+  "media": [
+   "week1/04_thermostat_1.jpg",
+   "week1/04_thermostat_2.jpg"
+  ],
+  "caption": "What number was your dad's thermostat locked on? Comment it.\n\nAI can write a symphony in four seconds. It can't get past a man in tall socks who says to put on a sweater.\n\nHumans 3, Robots 1.\n\n#dadhumor #thermostat #aimemes",
+  "alt": "Cartoon of a dad holding a robot away from the thermostat",
+  "print_file": "print/04_thermostat.png",
+  "product_name": "Dad Runs The Thermostat Ringer Tee"
+ },
+ {
+  "day": 5,
+  "type": "IMAGE",
+  "media": [
+   "week1/05_printer.jpg"
+  ],
+  "caption": "Send this to someone at work who is losing to the office printer right now.\n\nIt could smell their fear. It also wanted cyan to print in black.\n\nNo point for humans today. No point for robots either.\n\n#officehumor #workmemes #aimemes",
+  "alt": "Cartoon of a man and a robot sitting defeated beside a grinning office printer",
+  "print_file": "print/05_printer.png",
+  "product_name": "Printer 1 Ringer Tee"
+ },
+ {
+  "day": 6,
+  "type": "IMAGE",
+  "media": [
+   "week1/06_versions.jpg"
+  ],
+  "caption": "Tag the client who always goes back to version one.\n\nfinal_v47_FINAL_use_this_one.\n\nGraphic designers have lived like this for years. The AI lasted one afternoon.\n\nHumans 4, Robots 1.\n\n#designerhumor #workmemes #aimemes",
+  "alt": "Cartoon of a robot crying on a therapist's couch",
+  "print_file": "print/06_therapy.png",
+  "product_name": "I Liked The First One Ringer Tee"
+ },
+ {
+  "day": 7,
+  "type": "CAROUSEL",
+  "media": [
+   "week1/07_tuesday_1.jpg",
+   "week1/07_tuesday_2.jpg"
+  ],
+  "caption": "What part of your job would make an AI quit first? Comment it.\n\nEveryone asks if AI will take our jobs. Nobody asks if AI could survive a Monday.\n\nIt made it to 9:04.\n\nHumans 5, Robots 1.\n\n#workmemes #officehumor #aimemes",
+  "alt": "Cartoon of a burnt out robot collapsed on an office desk on Monday morning",
+  "print_file": "print/07_tuesday.png",
+  "product_name": "It'll Quit By Tuesday Ringer Tee"
+ }
+]
