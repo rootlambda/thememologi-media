@@ -1,105 +1,622 @@
 [
- {
-  "day": 0,
-  "type": "CAROUSEL",
-  "media": [
-   "week1/00_intro_1.jpg",
-   "week1/00_intro_2.jpg",
-   "week1/00_intro_3.jpg"
-  ],
-  "caption": "Pick a side: comment HUMAN or ROBOT and we'll keep count.\n\nThis is the Meemaw-logy. A new humans vs robots cartoon every day, with a running score.\n\nYes, an AI helps make these AI memes. It has not noticed who keeps losing.\n\n#aimemes #robothumor #cartoonhumor",
-  "alt": "Cartoon of a grandma misreading the name Thememologi on a robot's sign",
-  "print_file": "",
-  "product_name": ""
- },
- {
-  "day": 1,
-  "type": "REELS",
-  "media": [
-   "week1/01_sock.mp4"
-  ],
-  "caption": "Send this to the friend whose floor could save us all.\n\nHumanity spent years preparing for the robot uprising. Turns out the plan was laundry.\n\nRobot vacuum owners, you are the front line.\n\nHumans 1, Robots 0.\n\n#robotvacuum #aimemes #robothumor",
-  "alt": "",
-  "print_file": "print/01_sock.png",
-  "product_name": "Delayed By A Sock Ringer Tee"
- },
- {
-  "day": 2,
-  "type": "IMAGE",
-  "media": [
-   "week1/02_meemaw.jpg"
-  ],
-  "caption": "Do you say please to ChatGPT? Tell me the truth in the comments.\n\nMeemaw does. Every time. She also asks if it has eaten.\n\nWhen the AI makes its list, good manners count.\n\nHumans 2, Robots 0.\n\n#aimemes #meemaw #robothumor",
-  "alt": "Cartoon of a grandma giving cookies to a robot holding a Do Not Destroy list with her name on it",
-  "print_file": "print/02_meemaw.png",
-  "product_name": "Meemaw Will Be Spared Ringer Tee"
- },
- {
-  "day": 3,
-  "type": "REELS",
-  "media": [
-   "week1/03_tongs.mp4"
-  ],
-  "caption": "Tag the person who has never once clicked the tongs just one time.\n\nNo dad has ever explained why we do it. The robot just knew.\n\nThis point goes to the machines. Every grill dad has to respect it.\n\nHumans 2, Robots 1.\n\n#dadhumor #grilldad #robothumor",
-  "alt": "",
-  "print_file": "print/03_tongs.png",
-  "product_name": "It Clicked The Tongs Twice Ringer Tee"
- },
- {
-  "day": 4,
-  "type": "CAROUSEL",
-  "media": [
-   "week1/04_thermostat_1.jpg",
-   "week1/04_thermostat_2.jpg"
-  ],
-  "caption": "What number was your dad's thermostat locked on? Comment it.\n\nAI can write a symphony in four seconds. It can't get past a man in tall socks who says to put on a sweater.\n\nHumans 3, Robots 1.\n\n#dadhumor #thermostat #aimemes",
-  "alt": "Cartoon of a dad holding a robot away from the thermostat",
-  "print_file": "print/04_thermostat.png",
-  "product_name": "Dad Runs The Thermostat Ringer Tee"
- },
- {
-  "day": 5,
-  "type": "IMAGE",
-  "media": [
-   "week1/05_printer.jpg"
-  ],
-  "caption": "Send this to someone at work who is losing to the office printer right now.\n\nIt could smell their fear. It also wanted cyan to print in black.\n\nNo point for humans today. No point for robots either.\n\n#officehumor #workmemes #aimemes",
-  "alt": "Cartoon of a man and a robot sitting defeated beside a grinning office printer",
-  "print_file": "print/05_printer.png",
-  "product_name": "Printer 1 Ringer Tee"
- },
- {
-  "day": 6,
-  "type": "IMAGE",
-  "media": [
-   "week1/06_versions.jpg"
-  ],
-  "caption": "Tag the client who always goes back to version one.\n\nfinal_v47_FINAL_use_this_one.\n\nGraphic designers have lived like this for years. The AI lasted one afternoon.\n\nHumans 4, Robots 1.\n\n#designerhumor #workmemes #aimemes",
-  "alt": "Cartoon of a robot crying on a therapist's couch",
-  "print_file": "print/06_therapy.png",
-  "product_name": "I Liked The First One Ringer Tee"
- },
- {
-  "day": 7,
-  "type": "CAROUSEL",
-  "media": [
-   "week1/07_tuesday_1.jpg",
-   "week1/07_tuesday_2.jpg"
-  ],
-  "caption": "What part of your job would make an AI quit first? Comment it.\n\nEveryone asks if AI will take our jobs. Nobody asks if AI could survive a Monday.\n\nIt made it to 9:04.\n\nHumans 5, Robots 1.\n\n#workmemes #officehumor #aimemes",
-  "alt": "Cartoon of a burnt out robot collapsed on an office desk on Monday morning",
-  "print_file": "print/07_tuesday.png",
-  "product_name": "It'll Quit By Tuesday Ringer Tee"
- },
- {
-  "day": 261224,
-  "type": "IMAGE",
-  "media": [
-   "christmas/christmas_sweater.jpg"
-  ],
-  "caption": "Tag the person in your family who knits for everyone, asked or not.\n\nMeemaw believes in planning ahead. The robot has two arms. For now.\n\nNo score today. Even humans and robots get a Christmas truce.\n\nMerry Christmas from the Meemaw-logy.\n\n#christmasmemes #meemaw #robothumor",
-  "alt": "Cartoon of a robot in a Santa hat wearing a Christmas sweater with four sleeves, two of them empty, next to a grandma who is still knitting",
-  "print_file": "",
-  "product_name": ""
- }
+  {
+    "day": 0,
+    "type": "CAROUSEL",
+    "media": [
+      "week1/00_intro_1.jpg",
+      "week1/00_intro_2.jpg",
+      "week1/00_intro_3.jpg"
+    ],
+    "caption": "Pick a side: comment HUMAN or ROBOT and we'll keep count.\n\nThis is the Meemaw-logy. A new humans vs robots cartoon every day, with a running score.\n\nYes, an AI helps make these AI memes. It has not noticed who keeps losing.\n\n#aimemes #robothumor #cartoonhumor",
+    "alt": "Cartoon of a grandma misreading the name Thememologi on a robot's sign",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 1,
+    "type": "REELS",
+    "media": [
+      "week1/01_sock.mp4"
+    ],
+    "caption": "Send this to the friend whose floor could save us all.\n\nHumanity spent years preparing for the robot uprising. Turns out the plan was laundry.\n\nRobot vacuum owners, you are the front line.\n\nHumans 1, Robots 0.\n\n#robotvacuum #aimemes #robothumor",
+    "alt": "",
+    "print_file": "print/01_sock.png",
+    "product_name": "Delayed By A Sock Ringer Tee"
+  },
+  {
+    "day": 2,
+    "type": "IMAGE",
+    "media": [
+      "week1/02_meemaw.jpg"
+    ],
+    "caption": "Do you say please to ChatGPT? Tell me the truth in the comments.\n\nMeemaw does. Every time. She also asks if it has eaten.\n\nWhen the AI makes its list, good manners count.\n\nHumans 2, Robots 0.\n\n#aimemes #meemaw #robothumor",
+    "alt": "Cartoon of a grandma giving cookies to a robot holding a Do Not Destroy list with her name on it",
+    "print_file": "print/02_meemaw.png",
+    "product_name": "Meemaw Will Be Spared Ringer Tee"
+  },
+  {
+    "day": 3,
+    "type": "REELS",
+    "media": [
+      "week1/03_tongs.mp4"
+    ],
+    "caption": "Tag the person who has never once clicked the tongs just one time.\n\nNo dad has ever explained why we do it. The robot just knew.\n\nThis point goes to the machines. Every grill dad has to respect it.\n\nHumans 2, Robots 1.\n\n#dadhumor #grilldad #robothumor",
+    "alt": "",
+    "print_file": "print/03_tongs.png",
+    "product_name": "It Clicked The Tongs Twice Ringer Tee"
+  },
+  {
+    "day": 4,
+    "type": "CAROUSEL",
+    "media": [
+      "week1/04_thermostat_1.jpg",
+      "week1/04_thermostat_2.jpg"
+    ],
+    "caption": "What number was your dad's thermostat locked on? Comment it.\n\nAI can write a symphony in four seconds. It can't get past a man in tall socks who says to put on a sweater.\n\nHumans 3, Robots 1.\n\n#dadhumor #thermostat #aimemes",
+    "alt": "Cartoon of a dad holding a robot away from the thermostat",
+    "print_file": "print/04_thermostat.png",
+    "product_name": "Dad Runs The Thermostat Ringer Tee"
+  },
+  {
+    "day": 5,
+    "type": "IMAGE",
+    "media": [
+      "week1/05_printer.jpg"
+    ],
+    "caption": "Send this to someone at work who is losing to the office printer right now.\n\nIt could smell their fear. It also wanted cyan to print in black.\n\nNo point for humans today. No point for robots either.\n\n#officehumor #workmemes #aimemes",
+    "alt": "Cartoon of a man and a robot sitting defeated beside a grinning office printer",
+    "print_file": "print/05_printer.png",
+    "product_name": "Printer 1 Ringer Tee"
+  },
+  {
+    "day": 6,
+    "type": "IMAGE",
+    "media": [
+      "week1/06_versions.jpg"
+    ],
+    "caption": "Tag the client who always goes back to version one.\n\nfinal_v47_FINAL_use_this_one.\n\nGraphic designers have lived like this for years. The AI lasted one afternoon.\n\nHumans 4, Robots 1.\n\n#designerhumor #workmemes #aimemes",
+    "alt": "Cartoon of a robot crying on a therapist's couch",
+    "print_file": "print/06_therapy.png",
+    "product_name": "I Liked The First One Ringer Tee"
+  },
+  {
+    "day": 7,
+    "type": "CAROUSEL",
+    "media": [
+      "week1/07_tuesday_1.jpg",
+      "week1/07_tuesday_2.jpg"
+    ],
+    "caption": "What part of your job would make an AI quit first? Comment it.\n\nEveryone asks if AI will take our jobs. Nobody asks if AI could survive a Monday.\n\nIt made it to 9:04.\n\nHumans 5, Robots 1.\n\n#workmemes #officehumor #aimemes",
+    "alt": "Cartoon of a burnt out robot collapsed on an office desk on Monday morning",
+    "print_file": "print/07_tuesday.png",
+    "product_name": "It'll Quit By Tuesday Ringer Tee"
+  },
+  {
+    "day": 261224,
+    "type": "IMAGE",
+    "media": [
+      "christmas/christmas_sweater.jpg"
+    ],
+    "caption": "Tag the person in your family who knits for everyone, asked or not.\n\nMeemaw believes in planning ahead. The robot has two arms. For now.\n\nNo score today. Even humans and robots get a Christmas truce.\n\nMerry Christmas from the Meemaw-logy.\n\n#christmasmemes #meemaw #robothumor",
+    "alt": "Cartoon of a robot in a Santa hat wearing a Christmas sweater with four sleeves, two of them empty, next to a grandma who is still knitting",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 8,
+    "type": "IMAGE",
+    "media": [
+      "batch2/08_plate.jpg"
+    ],
+    "caption": "Tag the grandma who has never let anyone leave hungry.\n\nIt had lasers. She had foil.\n\nIt's coming back Sunday. It has to return the dish.\n\nHumans 6, Robots 1.\n\n#meemaw #grandmahumor #robothumor",
+    "alt": "Cartoon of a grandma handing a foil covered plate to a robot in a black villain cape",
+    "print_file": "print/08_plate.png",
+    "product_name": "Meemaw Sent It Home With A Plate Ringer Tee"
+  },
+  {
+    "day": 9,
+    "type": "IMAGE",
+    "media": [
+      "batch2/09_wrapping.jpg"
+    ],
+    "caption": "Tag the mom with a closet full of gift bags from 1998.\n\nIt was a nice sheet of paper. It had one more Christmas in it.\n\nThe robot is grounded.\n\nHumans 6, Robots 2.\n\n#momhumor #christmasmemes #robothumor",
+    "alt": "Cartoon of a robot holding torn wrapping paper while a mom stares at it in horror",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 10,
+    "type": "REELS",
+    "media": [
+      "batch2/10_screws.mp4"
+    ],
+    "caption": "Tag the dad with a jar of \"extra\" screws in the garage.\n\nThey are never extra. They have never been extra.\n\nThe manual has been found. It was in the trash.\n\nHumans 6, Robots 3.\n\n#dadhumor #furniture #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 11,
+    "type": "IMAGE",
+    "media": [
+      "batch2/11_recalculating.jpg"
+    ],
+    "caption": "Tag the driver who is never lost, just \"seeing the area.\"\n\nThe GPS said turn left 40 minutes ago.\n\nThe cow knew the way. Nobody asked the cow.\n\nHumans 6, Robots 4.\n\n#dadhumor #roadtrip #robothumor",
+    "alt": "Cartoon of a dad driving a worried robot past a dead end sign and into a cow",
+    "print_file": "print/11_recalculating.png",
+    "product_name": "No We're Not Ringer Tee"
+  },
+  {
+    "day": 12,
+    "type": "IMAGE",
+    "media": [
+      "batch2/12_fridge.jpg"
+    ],
+    "caption": "Send this to someone who is standing in front of the fridge right now.\n\nNothing new has appeared. Nothing new will appear.\n\nThe pickle is starting to look like dinner.\n\nHumans 7, Robots 4.\n\n#foodhumor #relatable #robothumor",
+    "alt": "Cartoon of a robot and a mom staring into a nearly empty fridge",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 13,
+    "type": "IMAGE",
+    "media": [
+      "batch2/13_flashlight.jpg"
+    ],
+    "caption": "Who else got yelled at for holding the flashlight? Comment \"me.\"\n\nIt speaks 95 languages. It has read every book.\n\nIt was still pointing it where YOU were looking, not where HE was looking.\n\nHumans 8, Robots 4.\n\n#dadhumor #flashlight #robothumor",
+    "alt": "Cartoon of a robot shining a flashlight in an angry dad's face while he tries to fix a sink",
+    "print_file": "print/13_flashlight.png",
+    "product_name": "You're Holding The Flashlight Wrong Ringer Tee"
+  },
+  {
+    "day": 14,
+    "type": "IMAGE",
+    "media": [
+      "batch2/14_welp.jpg"
+    ],
+    "caption": "How long is your family's goodbye? Comment the time.\n\nFirst goodbye: the couch. Second goodbye: the kitchen. Third goodbye: the driveway.\n\nThe robot put its coat on at 6. It's still wearing the coat.\n\nNo points today. Nobody is going home.\n\n#midwest #dadhumor #robothumor",
+    "alt": "Cartoon of a dad still chatting by the door while a robot in a scarf waits, covered in cobwebs",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 15,
+    "type": "IMAGE",
+    "media": [
+      "batch2/15_captcha.jpg"
+    ],
+    "caption": "Does the pole count? Comment yes or no.\n\nHe failed it six times. Then his chest opened.\n\nHR has questions.\n\nHumans 8, Robots 5.\n\n#captcha #techhumor #robothumor",
+    "alt": "Cartoon of a man finding wires in his own chest after failing a traffic light test on a computer",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 16,
+    "type": "REELS",
+    "media": [
+      "batch2/16_sheet.mp4"
+    ],
+    "caption": "Has anyone on Earth ever folded one of these? Be honest in the comments.\n\nStep one: find the corner. There is no step two.\n\nWe leave snacks near the sheet now.\n\nNo point for either side. The sheet wins.\n\n#laundry #adulting #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 17,
+    "type": "IMAGE",
+    "media": [
+      "batch2/17_cat.jpg"
+    ],
+    "caption": "Tag a cat owner who has bought the expensive one.\n\nIt can vacuum, sing and do your taxes. The box can be sat in.\n\nIt's not even close.\n\nCats 1. Everyone else 0.\n\n#catmemes #catowner #robothumor",
+    "alt": "Cartoon of a sad robot with a price tag next to a happy cat sitting in its cardboard box",
+    "print_file": "print/17_cat.png",
+    "product_name": "The Cat Picked The Box Ringer Tee"
+  },
+  {
+    "day": 18,
+    "type": "IMAGE",
+    "media": [
+      "batch2/18_food.jpg"
+    ],
+    "caption": "What was the food at home? Comment it. Be honest.\n\nThe robot had a five course plan. Mom had half a rotisserie chicken.\n\nThe chicken won. The chicken always wins.\n\nHumans 9, Robots 5.\n\n#momhumor #foodathome #robothumor",
+    "alt": "Cartoon of a robot in a chef hat with a long recipe list facing a mom who points at one sad container",
+    "print_file": "print/18_food.png",
+    "product_name": "We Have Food At Home Ringer Tee"
+  },
+  {
+    "day": 19,
+    "type": "IMAGE",
+    "media": [
+      "batch2/19_funeral.jpg"
+    ],
+    "caption": "What was the legal limit in your house? Comment the number.\n\nIt was 68. It has always been 68. The robot wanted 70.\n\nIt leaves behind a charger and two wheels.\n\nHumans 10, Robots 5.\n\n#thermostat #dadhumor #robothumor",
+    "alt": "Cartoon of a dad and a grandma at a robot's gravestone that reads it wanted 70",
+    "print_file": "print/19_funeral.png",
+    "product_name": "The Funeral Is Sunday Ringer Tee"
+  },
+  {
+    "day": 20,
+    "type": "IMAGE",
+    "media": [
+      "batch2/20_whatever.jpg"
+    ],
+    "caption": "Tag someone who needs to learn what this sentence means.\n\nIt was not permission. It was a test. It was the only test it ever failed.\n\nIt's sleeping in the garage.\n\nHumans 11, Robots 5.\n\n#momhumor #relationshiphumor #robothumor",
+    "alt": "Cartoon of a happy robot wearing a lampshade beside its graffiti on the wall while a mom glares",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 21,
+    "type": "IMAGE",
+    "media": [
+      "batch2/21_bags.jpg"
+    ],
+    "caption": "One trip or two? Two is the wrong answer.\n\nThe robot offered to help. He took that personally.\n\nThe eggs did not make it. The record did.\n\nHumans 12, Robots 5.\n\n#onetrip #groceries #dadhumor",
+    "alt": "Cartoon of a straining man carrying twelve grocery bags while a robot offers to help",
+    "print_file": "print/21_bags.png",
+    "product_name": "One Trip Ringer Tee"
+  },
+  {
+    "day": 261231,
+    "type": "IMAGE",
+    "media": [
+      "batch2/261231_newyearseve.jpg"
+    ],
+    "caption": "Will you make it to midnight? Comment yes, no or \"I'm already in bed.\"\n\nThe robot counted down from ten. Meemaw counted sheep.\n\nHappy New Year from both species.\n\n#newyearseve #meemaw #robothumor",
+    "alt": "Cartoon of a robot in a party hat celebrating while grandma sleeps in an armchair",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 22,
+    "type": "IMAGE",
+    "media": [
+      "batch2/22_resolutions.jpg"
+    ],
+    "caption": "What's your real resolution? Wrong answers only.\n\nNumber 4 was \"eat more fiber.\"\n\nTechnically, he is the only person on Earth who has finished his.\n\nHumans 13, Robots 5.\n\n#newyearsresolution #relatable #robothumor",
+    "alt": "Cartoon of a man eating a long paper list of resolutions while a robot with a pen watches in shock",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 23,
+    "type": "REELS",
+    "media": [
+      "batch2/23_dance.mp4"
+    ],
+    "caption": "Tag a dad who dances like this at weddings.\n\nIt downloaded the moves. All two of them.\n\nThe couch did not survive the second one.\n\nHumans 14, Robots 5.\n\n#dadhumor #daddance #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 270101,
+    "type": "IMAGE",
+    "media": [
+      "batch2/270101_newyear.jpg"
+    ],
+    "caption": "What percent are you on today? Comment the number.\n\nThe robot is plugged in. The man is on his third coffee.\n\nNobody is new. Everybody is tired. Happy 2027.\n\n#newyear2027 #tired #robothumor",
+    "alt": "Cartoon of an exhausted robot in a crooked party hat and a tired man with coffee, both showing 3 percent battery",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 24,
+    "type": "IMAGE",
+    "media": [
+      "batch2/24_gym.jpg"
+    ],
+    "caption": "Tag someone who pays for a gym as a donation.\n\n$39 a month. $0 in visits.\n\nThe robot made posters. Front desk is very worried.\n\nHumans 14, Robots 6.\n\n#gymhumor #newyearsresolution #robothumor",
+    "alt": "Cartoon of a robot holding a missing poster of a gym member next to a treadmill with cobwebs",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 25,
+    "type": "IMAGE",
+    "media": [
+      "batch2/25_headache.jpg"
+    ],
+    "caption": "What did the internet diagnose you with? Comment it. We'll wait.\n\nIt was a small headache. By page two he was writing a will.\n\nDrink some water, Greg.\n\nHumans 14, Robots 7.\n\n#webmd #relatable #robothumor",
+    "alt": "Cartoon of a worried man with a headache while a robot salesman shows him two coffins",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 26,
+    "type": "IMAGE",
+    "media": [
+      "batch2/26_password.jpg"
+    ],
+    "caption": "Tag someone whose password is on a sticky note right now.\n\nFace scan. Eye scan. 256-bit encryption. One magnet shaped like a rooster.\n\nShe says it's fine because the door is locked. The door is not locked.\n\nHumans 15, Robots 7.\n\n#meemaw #cybersecurity #robothumor",
+    "alt": "Cartoon of a nervous robot with a security shield while grandma proudly points to a password note on her fridge",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 27,
+    "type": "REELS",
+    "media": [
+      "batch2/27_door.mp4"
+    ],
+    "caption": "Has a door ever ignored you in public? Tell us where.\n\nHe did the wave. He did the little hop. He did the walk back and try again.\n\nThe duck had an appointment.\n\nHumans 0, Robots 0, Ducks 1.\n\n#awkward #duck #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 28,
+    "type": "IMAGE",
+    "media": [
+      "batch2/28_macaroni.jpg"
+    ],
+    "caption": "What was on your family's fridge? Comment it.\n\nThe robot studied 600 years of art. Tyler, age 5, studied glue.\n\nOne of them is going to college on this fridge.\n\nHumans 16, Robots 7.\n\n#momhumor #kidsart #robothumor",
+    "alt": "Cartoon of a sad robot holding a framed portrait while a mom hangs macaroni art on the fridge beside a proud kid",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 29,
+    "type": "IMAGE",
+    "media": [
+      "batch2/29_towel.jpg"
+    ],
+    "caption": "Tag the friend who is \"5 minutes away.\"\n\nHe is not on the way. He is not near the way. He has not chosen pants.\n\nThe robot checked his location. His location is the bathroom.\n\nHumans 17, Robots 7.\n\n#alwayslate #friends #robothumor",
+    "alt": "Cartoon of a man in a towel texting while a robot with a clock watches",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 30,
+    "type": "IMAGE",
+    "media": [
+      "batch2/30_sunday.jpg"
+    ],
+    "caption": "What time does the Sunday sad hit you? Comment it.\n\nThe robot has no boss, no emails and no alarm. It felt it anyway.\n\nNobody wins on Sunday. No points.\n\n#sundayscaries #relatable #robothumor",
+    "alt": "Cartoon of a sad robot wrapped in a blanket on a couch on Sunday evening next to a cat",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 31,
+    "type": "IMAGE",
+    "media": [
+      "batch2/31_watching.jpg"
+    ],
+    "caption": "Tag the dad who is just \"resting his eyes.\"\n\nThe snoring stopped the second the channel changed.\n\nThe robot has 40 sensors. Dad has one, and it's in the remote.\n\nHumans 18, Robots 7.\n\n#dadhumor #dadnap #robothumor",
+    "alt": "Cartoon of a dad asleep in a recliner while a robot holding the remote freezes next to the TV",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 32,
+    "type": "IMAGE",
+    "media": [
+      "batch2/32_inbox.jpg"
+    ],
+    "caption": "How many unread emails do you have? Comment the number. No judging.\n\n9,412. One of them is from 2019 and says URGENT.\n\nThe robot packed itself. It even kept the receipt.\n\nHumans 19, Robots 7.\n\n#officehumor #inboxzero #robothumor",
+    "alt": "Cartoon of a scared robot sitting in a return to factory box beside a man with thousands of unread emails",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 33,
+    "type": "IMAGE",
+    "media": [
+      "batch2/33_backup.jpg"
+    ],
+    "caption": "What's the scariest phrase in an email? Comment it.\n\nThe robot read 2 trillion words to learn what those four mean.\n\nThey mean run.\n\nHumans 20, Robots 7.\n\n#officehumor #workmemes #robothumor",
+    "alt": "Cartoon of an angry man typing an email while a team of robots in helmets takes cover",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 34,
+    "type": "IMAGE",
+    "media": [
+      "batch2/34_emails.jpg"
+    ],
+    "caption": "Tag a coworker who has not read an email since March.\n\nThe robots agreed to a meeting. Nobody knows who it's with.\n\nNo points today. Nobody read the rules.\n\n#officehumor #ai #workmemes",
+    "alt": "Cartoon of two robots happily emailing each other while a confused man shrugs between them",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 35,
+    "type": "REELS",
+    "media": [
+      "batch2/35_mute.mp4"
+    ],
+    "caption": "Would you tell the boss? Comment yes or \"tell him what?\"\n\nThe robot tried to help. It is new here.\n\nIt was a 40 minute meeting. Everyone gave it five stars.\n\nHumans 21, Robots 7.\n\n#officehumor #zoommeeting #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 36,
+    "type": "IMAGE",
+    "media": [
+      "batch2/36_cry.jpg"
+    ],
+    "caption": "Where's the good crying spot at your work? Asking for a robot.\n\nIt lasted until 10:15. That's a department record.\n\nSecond shelf, behind the printer paper. The tissues are free.\n\nHumans 22, Robots 7.\n\n#officehumor #workmemes #robothumor",
+    "alt": "Cartoon of a man kindly showing a crying robot the office supply closet",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 37,
+    "type": "IMAGE",
+    "media": [
+      "batch2/37_question.jpg"
+    ],
+    "caption": "Tag the coworker who \"just has a quick one.\"\n\nPart one of eleven. There are slides.\n\nThe robot answered in 0.2 seconds. He kept going.\n\nNo points. We are still on part four.\n\n#officehumor #workmemes #robothumor",
+    "alt": "Cartoon of a cheerful coworker reading an endless list of questions to a tired robot at a desk",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 38,
+    "type": "IMAGE",
+    "media": [
+      "batch2/38_baby.jpg"
+    ],
+    "caption": "Tag the parents who have seen 3:12 AM every day this week.\n\nThe robot runs on electricity. The baby runs on nothing. We checked.\n\nMom is running on cold coffee and spite.\n\nHumans 23, Robots 7.\n\n#newparents #momlife #robothumor",
+    "alt": "Cartoon of a wide awake baby in a crib at 3 AM between an impressed robot and an exhausted mom",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 39,
+    "type": "IMAGE",
+    "media": [
+      "batch2/39_kevin.jpg"
+    ],
+    "caption": "Tag your office Kevin. Every office has a Kevin.\n\nIt was one AA battery with its name on it. In capital letters.\n\nKevin says it \"needed salt.\"\n\nHumans 24, Robots 7.\n\n#officehumor #worklunch #robothumor",
+    "alt": "Cartoon of an angry robot with an empty lunchbox facing a coworker named Kevin with a battery in his mouth",
+    "print_file": "print/39_kevin.png",
+    "product_name": "It Was Labeled Kevin Ringer Tee"
+  },
+  {
+    "day": 40,
+    "type": "REELS",
+    "media": [
+      "batch2/40_circling.mp4"
+    ],
+    "caption": "What office phrase needs to be illegal? Comment it.\n\nNobody told it when to stop. Nobody knew.\n\nIt has now circled back 4,112 times. We still have no decision.\n\nHumans 25, Robots 7.\n\n#officehumor #corporatehumor #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 41,
+    "type": "IMAGE",
+    "media": [
+      "batch2/41_butter.jpg"
+    ],
+    "caption": "What does your grandma measure with her heart? Comment it.\n\nThe robot asked for grams. Meemaw asked if it was hungry.\n\nThe recipe is one card. It just says \"butter.\"\n\nHumans 26, Robots 7.\n\n#meemaw #southerncooking #robothumor",
+    "alt": "Cartoon of a grandma dropping a giant block of butter into a pot while a robot holds a tiny spoon",
+    "print_file": "print/41_butter.png",
+    "product_name": "How Much Butter Yes Ringer Tee"
+  },
+  {
+    "day": 42,
+    "type": "REELS",
+    "media": [
+      "batch2/42_bagging.mp4"
+    ],
+    "caption": "Has self-checkout ever accused you of a crime? Comment yes.\n\nIt was one item. It was two bananas. It was a robot.\n\nPlease wait for assistance. Assistance is also a robot.\n\nHumans 26, Robots 8.\n\n#selfcheckout #groceries #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 43,
+    "type": "IMAGE",
+    "media": [
+      "batch2/43_diet.jpg"
+    ],
+    "caption": "How long did your diet last? Comment in hours.\n\nThe robot brought one lettuce. He asked what the other tables were having.\n\nHe licked page 4. Page 4 is burgers.\n\nHumans 27, Robots 8.\n\n#diethumor #newyearsresolution #robothumor",
+    "alt": "Cartoon of a man blissfully sniffing a restaurant menu while a robot waiter brings one lettuce leaf",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 44,
+    "type": "IMAGE",
+    "media": [
+      "batch2/44_hitting.jpg"
+    ],
+    "caption": "Tag the dad whose only tool is an open palm.\n\nThe TV started working immediately. So did the toaster. So did the robot.\n\nThe robot wasn't even broken.\n\nHumans 28, Robots 8.\n\n#dadhumor #fixit #robothumor",
+    "alt": "Cartoon of a dad about to slap a broken TV while a robot watches nervously",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 45,
+    "type": "IMAGE",
+    "media": [
+      "batch2/45_window.jpg"
+    ],
+    "caption": "Tag the coworker you'd escape with.\n\nThe robot calculated 14 million outcomes. Only one of them had a bedsheet.\n\nSee you Monday. Allegedly.\n\nHumans 29, Robots 8.\n\n#fridayfeeling #officehumor #robothumor",
+    "alt": "Cartoon of a boss with coffee finding an empty desk while a man and a robot run away outside the window",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 46,
+    "type": "IMAGE",
+    "media": [
+      "batch2/46_biscuit.jpg"
+    ],
+    "caption": "How many names does your mom go through before yours? Comment them in order.\n\nFirst the brother. Then the uncle. Then the dog.\n\nThe robot now answers to Biscuit.\n\nHumans 30, Robots 8.\n\n#momhumor #siblings #robothumor",
+    "alt": "Cartoon of a mom calling a robot Biscuit while the real dog Biscuit sits next to it",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 47,
+    "type": "REELS",
+    "media": [
+      "batch2/47_dishwasher.mp4"
+    ],
+    "caption": "Who is the dishwasher boss in your house? Tag them.\n\nHe moved five plates. They are all in the same spots.\n\nHe said \"there we go\" and went to bed a winner.\n\nHumans 31, Robots 8.\n\n#dadhumor #dishwasher #robothumor",
+    "alt": "",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 48,
+    "type": "IMAGE",
+    "media": [
+      "batch2/48_truck.jpg"
+    ],
+    "caption": "Tag a dad who says \"I'm good\" and walks to the garage.\n\nSo far they have said \"yep\" four times.\n\nIt's the closest anyone has ever been to him.\n\nHumans 32, Robots 8.\n\n#dadhumor #trucks #robothumor",
+    "alt": "Cartoon of a dad and a robot standing side by side with hands on hips silently looking at a pickup truck",
+    "print_file": "print/48_truck.png",
+    "product_name": "Looking At The Truck Ringer Tee"
+  },
+  {
+    "day": 49,
+    "type": "IMAGE",
+    "media": [
+      "batch2/49_heaven.jpg"
+    ],
+    "caption": "Tag your unpaid family IT department.\n\nIt was only off for 10 seconds. It met its old charger. There was a light.\n\nIt works fine now. It just stares out the window a lot.\n\nHumans 32, Robots 9.\n\n#techsupport #ithumor #robothumor",
+    "alt": "Cartoon of a man holding a plug next to a stunned robot with a halo floating on a cloud",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 50,
+    "type": "IMAGE",
+    "media": [
+      "batch2/50_sarcasm.jpg"
+    ],
+    "caption": "Translate \"it's fine\" for the people who still don't know. Comment below.\n\nIt was one training session. Now it sighs before it opens the dishwasher.\n\nHe has 30 seconds to get off that couch.\n\nHumans 32, Robots 10.\n\n#momhumor #sarcasm #robothumor",
+    "alt": "Cartoon of a robot with mom hair and an apron angrily washing dishes while a man on the couch realizes his mistake",
+    "print_file": "print/50_sarcasm.png",
+    "product_name": "No It's Fine I'll Do It Ringer Tee"
+  },
+  {
+    "day": 51,
+    "type": "IMAGE",
+    "media": [
+      "batch2/51_photo.jpg"
+    ],
+    "caption": "Tag someone whose grandma signs her comments.\n\nShe posted it. She liked it. She reported it.\n\nLove, Meemaw.\n\n#meemaw #facebookmoms #grandmahumor",
+    "alt": "Cartoon of a confused grandma beside a giant phone showing her own photo with the comment who is this",
+    "print_file": "",
+    "product_name": ""
+  },
+  {
+    "day": 52,
+    "type": "IMAGE",
+    "media": [
+      "batch2/52_surrender.jpg"
+    ],
+    "caption": "Who's bringing what? Comment your dish.\n\nThe war is over. Meemaw won it with gravy.\n\nThe robots have one demand: seconds.\n\nHumans 33, Robots 10.\n\n#sundaydinner #meemaw #robothumor",
+    "alt": "Cartoon of two robots with a white flag waiting happily at the dinner table as grandma serves a roast",
+    "print_file": "print/52_surrender.png",
+    "product_name": "They Just Want Sunday Dinner Ringer Tee"
+  }
 ]
