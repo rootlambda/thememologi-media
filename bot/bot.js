@@ -118,12 +118,14 @@ async function ready(id) {
 }
 
 async function post() {
+  const force = e.MODE === 'post-now';                     // started by hand: ignores the clock, keeps the daily limit
   const now = ny(NOW()), s = slot(now.hour);
   const perDay = now.date < '2026-12-26' ? 2 : Math.min(3, Math.max(1, Number(e.POSTS_PER_DAY) || 1));   // three a day starts on 26 Dec 2026
-  if (!s || !['evening', 'noon', 'morning'].slice(0, perDay).includes(s)) return;
-  if (Object.values(state.memes).some(x => x.status === 'posting')) return;                               // sort that one out first
+  if (!force && (!s || !['evening', 'noon', 'morning'].slice(0, perDay).includes(s))) return;
+  if (Object.values(state.memes).some(x => x.status === 'posting')) { console.log('Another meme is still being checked.'); return; }
   const today = Object.values(state.memes).filter(x => x.posted_at).map(x => ny(x.posted_at)).filter(p => p.date === now.date);
-  if (today.length >= perDay || today.some(p => part(p.hour) === s)) return;
+  if (force && today.length >= perDay) { console.log(`Not posted: today's ${perDay} posts are done (New York date).`); await say(`Not posted: today's ${perDay} posts are already done (New York date).`); return; }
+  if (today.length >= perDay || (!force && today.some(p => part(p.hour) === s))) return;
   const m = nextMeme(now.date);
   if (!m) { if (state.emptyWarned !== now.date) { state.emptyWarned = now.date; await save('Nothing to post'); await say('There is no approved meme to post.'); } return; }
 

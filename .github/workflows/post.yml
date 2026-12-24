@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = test the keys only, nothing is posted. run = a normal run"
+        description: "check = test the keys only. run = normal run, posts only if a slot is open. post-now = post the next approved meme for real"
         type: choice
-        options: [check, run]
+        options: [check, run, post-now]
         default: check
 
 permissions:
