@@ -1,0 +1,40 @@
+name: Thememologi
+
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"     # every 20 minutes; bot.js decides what is due
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = test the keys only, nothing is posted. run = a normal run"
+        type: choice
+        options: [check, run]
+        default: check
+
+permissions:
+  contents: write                 # to save state.json
+
+concurrency:                      # two runs can never overlap
+  group: thememologi
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    # does nothing on a schedule until the repository variable POSTING_ENABLED is set to true
+    if: github.event_name == 'workflow_dispatch' || vars.POSTING_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+        with:
+          ref: main               # always the newest state, even if this run waited in the queue
+      - run: node bot/bot.js
+        env:
+          MODE: ${{ inputs.mode || 'run' }}
+          POSTING_ENABLED: ${{ vars.POSTING_ENABLED }}
+          POSTS_PER_DAY: "3"
+          MEDIA_BASE: https://rootlambda.github.io/thememologi-media
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
