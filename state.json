@@ -32,7 +32,9 @@
    "posted_at": "2026-12-24T21:39:42.840Z"
   },
   "5": {
-   "status": "approved"
+   "status": "posting",
+   "started": "2026-12-26T01:25:13.475Z",
+   "tries": 1
   },
   "6": {
    "status": "approved"
