@@ -32,9 +32,10 @@
    "posted_at": "2026-12-24T21:39:42.840Z"
   },
   "5": {
-   "status": "posting",
-   "started": "2026-12-26T01:25:13.475Z",
-   "tries": 1
+   "status": "posted",
+   "ig_media_id": "17920530891582872",
+   "permalink": "https://www.instagram.com/p/DhZKtPkpcUc/",
+   "posted_at": "2026-12-26T01:25:45.177Z"
   },
   "6": {
    "status": "approved"
