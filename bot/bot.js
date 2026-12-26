@@ -1,4 +1,4 @@
-// Thememologi bot. Runs on GitHub every 20 minutes: reads Telegram replies, sends previews of new memes,
+// Thememologi bot. Runs on GitHub several times a day: reads Telegram replies, sends previews of new memes,
 // posts the next approved meme when a slot is open, and sends a weekly report.
 // queue.json = the memes. state.json = what happened to each one (saved back to this repository).
 // The logs are public: never print keys, chat ids or raw web addresses that contain them.
@@ -48,8 +48,13 @@ async function save(msg, strict) {
 }
 
 const ny = x => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(x)).map(q => [q.type, q.value])); return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) }; };
-const slot = h => h < 8 ? '' : h < 11 ? 'morning' : h < 12 ? '' : h < 15 ? 'noon' : h < 19 ? '' : 'evening';
-const part = h => h < 11 ? 'morning' : h < 17 ? 'noon' : 'evening';      // which slot an earlier post counts for
+// GitHub often starts runs hours late, so slots are counted, not matched: by 8 am one post is due, by noon two, by 7 pm three
+// (New York time). A late run posts what is overdue, never two within 90 minutes and never more than the daily limit.
+const OPENS = [8, 12, 19], GAP = 90 * 60000, MAX_WAIT = 3 * 36e5;
+const perDay = date => date < '2026-12-26' ? 2 : Math.min(3, Math.max(1, Number(e.POSTS_PER_DAY) || 1));   // three a day starts on 26 Dec 2026
+const postTimes = () => Object.values(state.memes).filter(x => x.posted_at).map(x => Date.parse(x.posted_at));
+const doneOn = date => postTimes().filter(t => ny(t).date === date).length;
+const due = t => { const n = ny(t); return doneOn(n.date) < OPENS.slice(-perDay(n.date)).filter(h => n.hour >= h).length && t - Math.max(0, ...postTimes()) >= GAP; };
 const dated = date => Number(date.slice(2).replaceAll('-', ''));         // 2026-12-31 becomes 261231
 
 function nextMeme(date) {
@@ -119,13 +124,10 @@ async function ready(id) {
 
 async function post() {
   const force = e.MODE === 'post-now';                     // started by hand: ignores the clock, keeps the daily limit
-  const now = ny(NOW()), s = slot(now.hour);
-  const perDay = now.date < '2026-12-26' ? 2 : Math.min(3, Math.max(1, Number(e.POSTS_PER_DAY) || 1));   // three a day starts on 26 Dec 2026
-  if (!force && (!s || !['evening', 'noon', 'morning'].slice(0, perDay).includes(s))) return;
+  const now = ny(NOW()), limit = perDay(now.date);
+  if (!force && !due(NOW())) return;
   if (Object.values(state.memes).some(x => x.status === 'posting')) { console.log('Another meme is still being checked.'); return; }
-  const today = Object.values(state.memes).filter(x => x.posted_at).map(x => ny(x.posted_at)).filter(p => p.date === now.date);
-  if (force && today.length >= perDay) { console.log(`Not posted: today's ${perDay} posts are done (New York date).`); await say(`Not posted: today's ${perDay} posts are already done (New York date).`); return; }
-  if (today.length >= perDay || (!force && today.some(p => part(p.hour) === s))) return;
+  if (force && doneOn(now.date) >= limit) { console.log(`Not posted: today's ${limit} posts are done (New York date).`); await say(`Not posted: today's ${limit} posts are already done (New York date).`); return; }
   const m = nextMeme(now.date);
   if (!m) { if (state.emptyWarned !== now.date) { state.emptyWarned = now.date; await save('Nothing to post'); await say('There is no approved meme to post.'); } return; }
 
@@ -173,6 +175,15 @@ async function report() {
   if (rows.length) await say(['WEEKLY REPORT', '', 'Most shared:', ...rows.slice(0, 3).map(line), ...(rows.length > 3 ? ['', 'Least shared:', line(rows.at(-1))] : []), ...(bad ? ['', `Could not read ${bad} post(s).`] : []), '', 'Send this to Claude to plan next week.'].join('\n'));
 }
 
+// tells post.yml when to run the bot once more, if something is due within the next 3 hours
+function planNext() {
+  if (!e.GITHUB_OUTPUT) return;
+  let t = 0; const now = NOW();
+  if (Object.values(state.memes).some(x => x.status === 'posting')) t = now + 31 * 60000;
+  else for (let x = now + 10 * 60000; x <= now + MAX_WAIT && !t; x += 5 * 60000) if (due(x) && nextMeme(ny(x).date)) t = x;
+  if (t) { fs.appendFileSync(e.GITHUB_OUTPUT, `wake=${Math.floor(t / 1000)}\n`); console.log('Next post planned for', new Date(t).toISOString()); }
+}
+
 (async () => {
   const missing = ['IG_TOKEN', 'IG_USER_ID', 'TG_TOKEN', 'TG_CHAT'].filter(k => !e[k]);
   if (missing.length) { console.log('Missing secrets:', missing.join(', ')); process.exit(1); }
@@ -190,5 +201,6 @@ async function report() {
       if (name !== 'weekly report') break;
     }
   }
+  planNext();
   process.exit(failed ? 1 : 0);
 })().catch(x => { console.log('Failed:', x.message); process.exit(1); });

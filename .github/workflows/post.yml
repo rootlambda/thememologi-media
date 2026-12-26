@@ -2,7 +2,7 @@ name: Thememologi
 
 on:
   schedule:
-    - cron: "7,27,47 * * * *"     # every 20 minutes; bot.js decides what is due
+    - cron: "7,27,47 * * * *"     # asked for every 20 minutes, but GitHub often runs it only every few hours
   workflow_dispatch:
     inputs:
       mode:
@@ -14,14 +14,47 @@ on:
 permissions:
   contents: write                 # to save state.json
 
-concurrency:                      # two runs can never overlap
-  group: thememologi
-  cancel-in-progress: false
-
+# GitHub starts scheduled runs late, so each run also plans the next post:
+# bot = work now, wait = sleep until the planned time (3 hours at most), again = work once more
 jobs:
   bot:
     # does nothing on a schedule until the repository variable POSTING_ENABLED is set to true
     if: github.event_name == 'workflow_dispatch' || vars.POSTING_ENABLED == 'true'
+    concurrency: { group: thememologi, cancel-in-progress: false }      # two bots can never overlap
+    outputs:
+      wake: ${{ steps.bot.outputs.wake }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+        with:
+          ref: main               # always the newest state, even if this run waited in the queue
+      - id: bot
+        run: node bot/bot.js
+        env:
+          MODE: ${{ inputs.mode || 'run' }}
+          POSTING_ENABLED: ${{ vars.POSTING_ENABLED }}
+          POSTS_PER_DAY: "3"
+          MEDIA_BASE: https://rootlambda.github.io/thememologi-media
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+
+  wait:
+    needs: bot
+    if: needs.bot.outputs.wake != '' && vars.POSTING_ENABLED == 'true'
+    concurrency: { group: thememologi-wait, cancel-in-progress: true }   # only the newest run waits
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - env:
+          WAKE: ${{ needs.bot.outputs.wake }}
+        run: s=$(( WAKE - $(date +%s) )); if [ "$s" -gt 0 ]; then sleep "$s"; fi
+
+  again:
+    needs: wait
+    concurrency: { group: thememologi, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -30,7 +63,7 @@ jobs:
           ref: main               # always the newest state, even if this run waited in the queue
       - run: node bot/bot.js
         env:
-          MODE: ${{ inputs.mode || 'run' }}
+          MODE: run
           POSTING_ENABLED: ${{ vars.POSTING_ENABLED }}
           POSTS_PER_DAY: "3"
           MEDIA_BASE: https://rootlambda.github.io/thememologi-media
