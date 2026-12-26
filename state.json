@@ -38,9 +38,10 @@
    "posted_at": "2026-12-26T01:25:45.177Z"
   },
   "6": {
-   "status": "posting",
-   "started": "2026-12-26T14:27:41.491Z",
-   "tries": 1
+   "status": "posted",
+   "ig_media_id": "17981886465158577",
+   "permalink": "https://www.instagram.com/p/DhakQGajVD4/",
+   "posted_at": "2026-12-26T14:28:10.476Z"
   },
   "7": {
    "status": "approved"
