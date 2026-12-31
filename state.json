@@ -128,8 +128,9 @@
    "posted_at": "2026-12-31T00:05:40.175Z"
   },
   "21": {
-   "status": "approved",
-   "tries": 0
+   "status": "posting",
+   "started": "2026-12-31T18:14:02.803Z",
+   "tries": 1
   },
   "22": {
    "status": "approved",
