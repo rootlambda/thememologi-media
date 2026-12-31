@@ -262,9 +262,10 @@
    "posted_at": "2026-12-24T17:00:32.449Z"
   },
   "261231": {
-   "status": "posting",
-   "started": "2026-12-31T13:03:56.004Z",
-   "tries": 1
+   "status": "posted",
+   "ig_media_id": "17898177066619050",
+   "permalink": "https://www.instagram.com/p/DhnSpDRjZiO/",
+   "posted_at": "2026-12-31T13:04:05.584Z"
   },
   "270101": {
    "status": "approved",
