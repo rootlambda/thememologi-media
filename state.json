@@ -272,8 +272,9 @@
    "posted_at": "2026-12-31T13:04:05.584Z"
   },
   "270101": {
-   "status": "approved",
-   "tries": 0
+   "status": "posting",
+   "started": "2027-01-01T13:04:52.598Z",
+   "tries": 1
   }
  },
  "lastReport": "2026-12-27"
