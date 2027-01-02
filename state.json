@@ -158,9 +158,10 @@
    "posted_at": "2027-01-02T15:52:56.120Z"
   },
   "26": {
-   "status": "posting",
-   "started": "2027-01-02T17:23:05.749Z",
-   "tries": 1
+   "status": "posted",
+   "ig_media_id": "17937301014166913",
+   "permalink": "https://www.instagram.com/p/Dhs549PDt3W/",
+   "posted_at": "2027-01-02T17:23:16.041Z"
   },
   "27": {
    "status": "approved",
